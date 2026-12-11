@@ -1,0 +1,13 @@
+
+{
+  "name": "serverhub-bot",
+  "version": "1.0.0",
+  "description": "Offizieller ServerHub Discord Update Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
